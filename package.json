@@ -9,7 +9,14 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "chromatic:turbosnap": "chromatic --project-token=chpt_2af03bd6ce87a81 --only-changed --exit-zero-on-changes",
+    "chromatic": "chromatic --project-token=chpt_2af03bd6ce87a81",
+    "chromatic:externals": "chromatic --project-token=chpt_2af03bd6ce87a81 --only-changed --exit-zero-on-changes --externals \"public/**\"",
+    "chromatic:untraced": "chromatic --project-token=chpt_2af03bd6ce87a81 --only-changed --exit-zero-on-changes --untraced \"modes-config/**\"",
+    "chromatic:untraced-externals": "chromatic --project-token=chpt_2af03bd6ce87a81 --only-changed --exit-zero-on-changes --untraced \"modes-config/**\" --externals \"public/**\"",
+    "chromatic:onlystoryfiles": "chromatic --project-token=chpt_2af03bd6ce87a81 --only-changed --exit-zero-on-changes --only-story-files \"src/components/animations/**/*.stories.tsx\"",
+    "chromatic:onlystorynames": "chromatic --project-token=chpt_2af03bd6ce87a81 --only-changed --exit-zero-on-changes --only-story-names \"Animations/*\""
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
