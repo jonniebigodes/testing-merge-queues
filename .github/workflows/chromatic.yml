@@ -15,7 +15,7 @@ jobs:
           # (refs/pull/N/merge), not real head SHA. Merge commit's base parent drifts if
           # base branch moves after PR opened -> TurboSnap diffs against wrong baseline ->
           # false skips/inconsistent snapshots. Fix: checkout actual head commit.
-          # ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha }}
       - uses: actions/setup-node@v7
         with:
           node-version: 24.13.0
